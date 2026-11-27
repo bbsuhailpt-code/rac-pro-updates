@@ -1,11 +1,11 @@
 {
-  "version": "0.1.5",
-  "notes": "Clients home, faster loading, progress (% complete), actual qty with extra %, units list, text sizes, find & replace.",
-  "pub_date": "2026-11-18T11:19:43Z",
+  "version": "0.1.6",
+  "notes": "Item library, UK spelling with autocorrect, Ctrl/Shift/Alt+Enter keys, copy/paste and drag rows, several windows, new home with dark mode, numbering styles, extra % only for chosen units.",
+  "pub_date": "2026-11-27T14:29:10Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzRja2dyTUdWU1ZVOTdKcTZmVGsrSzlpVHA5T2tHL0FiT2ZYSjVPU3BOZjVhc3g1TTVCUjZQa2RzZlREWXRJQzhEUFVMNWJuWHBjdVV0TGRLSHQ3bXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MDAwNzgzCWZpbGU6UkFDIFByb18wLjEuNV94NjQtc2V0dXAuZXhlClFSL0xwaHpFaEd6aUpjZkdRQVJ2NVRwMHpyZ1Rtd3BLTmhoeFFkOUxmM3NhN3YwVWw5WnlvclRiRyszZ1hwa1BLdWFQMEVWUUpFUWtWZmVXUWNDRkRnPT0K",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzNwT0FKVjRybzE0WWRYK1UwREVMMzN2dnRBaVZkeS9sTkRYUHNJTFRsdEs2a3luTUh4elphVFVmQ3FOV1prYWROa0JURExqa3ZoTVJHNklYUkNKRUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzg5NzQ1CWZpbGU6UkFDIFByb18wLjEuNl94NjQtc2V0dXAuZXhlClc2aDduTE9mSDlFWXBMUDVyMys5WmdqMEd3S0RJdmhMSmpmcmZlV2JSVE1NWnBBN1h1RWo1bXF4TzhrajRCeWMzdXFwckpYSE04TUtOZVhqWTRmOUJnPT0K",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.6_x64-setup.exe"
     }
   }
 }
