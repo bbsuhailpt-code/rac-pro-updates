@@ -1,11 +1,11 @@
 {
-  "version": "0.1.6",
-  "notes": "Item library, UK spelling with autocorrect, Ctrl/Shift/Alt+Enter keys, copy/paste and drag rows, several windows, new home with dark mode, numbering styles, extra % only for chosen units.",
-  "pub_date": "2026-11-27T14:29:10Z",
+  "version": "0.1.7",
+  "notes": "PDF pages now fill down to the footer.",
+  "pub_date": "2026-12-04T14:25:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzNwT0FKVjRybzE0WWRYK1UwREVMMzN2dnRBaVZkeS9sTkRYUHNJTFRsdEs2a3luTUh4elphVFVmQ3FOV1prYWROa0JURExqa3ZoTVJHNklYUkNKRUFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzg5NzQ1CWZpbGU6UkFDIFByb18wLjEuNl94NjQtc2V0dXAuZXhlClc2aDduTE9mSDlFWXBMUDVyMys5WmdqMEd3S0RJdmhMSmpmcmZlV2JSVE1NWnBBN1h1RWo1bXF4TzhrajRCeWMzdXFwckpYSE04TUtOZVhqWTRmOUJnPT0K",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3dlclJJV0l5RCtYOHFCNFdXT0t4MkEwY1JpVis3R1kxbHY3NjFHWk1SM3lkcnliSERWeTZmYWRpRS94SzkxMzd6LzB1cFQ1OWJ4cnZXTHJXekZPekFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0MzAxCWZpbGU6UkFDIFByb18wLjEuN194NjQtc2V0dXAuZXhlCnVNdzc0VGNDMmtaVjQ3YUR4aExKTXVYcUN0QzQ4VE9YK1ZQLzREUW9kWXVEbCtHa0RCK2VrRXhCanFNZkpaR2lPMW5TTHlmUk10d3N3MXVRUnBNc0RBPT0K",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.7_x64-setup.exe"
     }
   }
 }
