@@ -1,11 +1,11 @@
 {
-  "version": "0.1.7",
-  "notes": "PDF pages now fill down to the footer.",
-  "pub_date": "2026-12-04T14:25:01Z",
+  "version": "0.1.8",
+  "notes": "Review flow: send BOQs for checking and pricing, return or mark ready, row notes, change marks, Windows notifications.",
+  "pub_date": "2026-12-05T05:32:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3dlclJJV0l5RCtYOHFCNFdXT0t4MkEwY1JpVis3R1kxbHY3NjFHWk1SM3lkcnliSERWeTZmYWRpRS94SzkxMzd6LzB1cFQ1OWJ4cnZXTHJXekZPekFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk0MzAxCWZpbGU6UkFDIFByb18wLjEuN194NjQtc2V0dXAuZXhlCnVNdzc0VGNDMmtaVjQ3YUR4aExKTXVYcUN0QzQ4VE9YK1ZQLzREUW9kWXVEbCtHa0RCK2VrRXhCanFNZkpaR2lPMW5TTHlmUk10d3N3MXVRUnBNc0RBPT0K",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3d0L0tkMFZnK1VrR1dSWXkxSjd6ZTU2NEhhZFlOaUU2QWdpSGJQdjB4SElYUDZNdjh4NTkxTFlQbVBzNXBOcDVSaGFSY1lZREwzR0tIbjZMb211S2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4NzU0CWZpbGU6UkFDIFByb18wLjEuOF94NjQtc2V0dXAuZXhlClA1alJyRjlRMFlEdXR3VHJSK0J0TFI4TmVCRkl6dXViZUR5ZW8yMTJmNEEzRmtWR09odExQWGdZTGZRdkdPSjl1QjIzbFliQXpvK3l3N3Q2ZGl0bkR3PT0K",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.8_x64-setup.exe"
     }
   }
 }
