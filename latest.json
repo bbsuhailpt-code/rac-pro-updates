@@ -1,11 +1,11 @@
 {
-  "version": "0.1.9",
-  "notes": "New home layout, Issued BOQ page with saved PDF and Excel files, new file names, drag rows fixed.",
-  "pub_date": "2026-12-07T07:07:12Z",
+  "version": "0.1.10",
+  "notes": "Locations inside clients, Issued BOQ shows the latest issue only, issued files made automatically.",
+  "pub_date": "2026-12-07T07:27:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzBMSC9aTkZYNDNUQi9TZXJNUmdzU1YvbmY2OUxNUWRib0dLdzFvdWQ0WXFCRzhJelhjV1BSOFE3ZFlhQ3FOWDM5ZS95TEptNmd3aWpZRUkwemppd0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MjMyCWZpbGU6UkFDIFByb18wLjEuOV94NjQtc2V0dXAuZXhlClVMSUdxWkJqbDJWYitZdXhVUGo5UklqRDFsc1pTVjNqQlZmbnVoaEFKYVFTbVpzdEo1NmRTdjJJOFl0M0VnRkZ0UW44bnFibnFtVnFXcHZCKzBKdkFBPT0K",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzZkNEtSdjM2dk1XcFlQcXZPN0kwc0N3WVlTUituYUY0RlJIWG5yUWlqb0V5L2ZZNGFKK1F1WUZRVjVoSzlDY0tXaG1ORHI0R3lzOHRicU93dFpsQXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI4NDY0CWZpbGU6UkFDIFByb18wLjEuMTBfeDY0LXNldHVwLmV4ZQpzZzFMSjdDSU9NWjBqbUJGQTdDVktldEwzdmxRQi9kWk5wRlczSllIWGd3Z1ZHQU5UUWVReWpBbkFRTis1UVBXVzZhS1ExbWpGYWJ5d1Z6YnY1ekFEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.10_x64-setup.exe"
     }
   }
 }
