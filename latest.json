@@ -1,11 +1,11 @@
 {
-  "version": "0.1.12",
-  "notes": "Settings as a full page, menus no longer cut off, table fits narrow windows.",
-  "pub_date": "2026-12-07T07:41:25Z",
+  "version": "0.1.13",
+  "notes": "Issued files in client/year/location folders, move shared folder for all PCs.",
+  "pub_date": "2026-12-07T08:13:15Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzkrdzdFd2Z3RUFsZlFDbkpxZW9WU1BTc2E0Wmw4NXJNK0hzNEdKRWc3ZzJZeS9QL09QMHFrUXZMT2VERThxNXh4YjZONHhrMHdLbzdZNEswanVNd0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI5Mjg1CWZpbGU6UkFDIFByb18wLjEuMTJfeDY0LXNldHVwLmV4ZQpmRldyWEYydmgzU1A3Z1VLR2Rjb29Ma1NCMzloS2dTNFNwOUE2WXdWZTkwbmhVZmY3Q2U0QXlwZmVwVmdHRXRiNWNDZmFzYXdYeml2cm1iSHJaUVpEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzYwdTNGM0VYNGhQbW9hczkva0V4cVpNUll2OFU1elIxbEdsRFlwaVVZaExnajZCdXRjcUZRbWxlVjI1RWtFcm9pZjlLZCtXNW1hVHhVT01VMFpKOXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMxMTk1CWZpbGU6UkFDIFByb18wLjEuMTNfeDY0LXNldHVwLmV4ZQorWnd5NXduOGRIaUdnVGpqTk9nTzk0TjE2WERVdGtpcWdRUHpGdWNkRG1ObFVmQUF0d2VqcGljMkd3SzQ1OWQycHcrdlZEeEFrdnduU3VPTGRFckZCZz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.13_x64-setup.exe"
     }
   }
 }
