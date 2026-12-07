@@ -1,11 +1,11 @@
 {
-  "version": "0.1.16",
-  "notes": "Linked BOQs are sent to Estimator for BOQ check.",
-  "pub_date": "2026-12-07T12:09:36Z",
+  "version": "0.1.17",
+  "notes": "Quotation page, revisions A/B/C, invoices, purchase orders, suppliers, received PO.",
+  "pub_date": "2026-12-07T14:23:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzIvZldkOUZrZ1RDaDdvWDRBckhQdzY4bXE3TmE0UFZ2d21pS0pkQzJoYTZCTFJHdmhqcXJMZkdjN2xnczRZUm9DLzFZWmZCM09pMU54NzhiM3llNXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ1Mzc2CWZpbGU6UkFDIFByb18wLjEuMTZfeDY0LXNldHVwLmV4ZQpBakJKYlQvbXFZRzd1QmpoMm51Mi95dVh0ZXdrN1I5YnpwSGJ4c1JyU1ozOHdjT0tqM1VTMG9DUUNEb0tSMlpkY3A1Z1FRVENiYTdjN3h6QmkwZURDQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3poVmJHTnlSY1FkYzhibzQvME42c1hnbjFRWGlaTmFTUFpTcjZ6OXRaRnNFVHRFc0EvY0lmcHk4Q0wvM2Y3cXd0TDF2dVB4WVpablJ4aHJ2WUQ2c3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjUzMzk2CWZpbGU6UkFDIFByb18wLjEuMTdfeDY0LXNldHVwLmV4ZQpseHI1RkpJeEJhS3NYRndDZnZ5ZDduMVZ5VWpqYjdvU3pDd0VldDN2NHp1WWJEOE4xYnN6R3U1T3FqUDdJQWxlb0ltSjZTMzBFUGV0VW9aTGRXMThCdz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.17_x64-setup.exe"
     }
   }
 }
