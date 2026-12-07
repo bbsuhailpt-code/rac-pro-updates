@@ -1,11 +1,11 @@
 {
-  "version": "0.1.13",
-  "notes": "Issued files in client/year/location folders, move shared folder for all PCs.",
-  "pub_date": "2026-12-07T08:13:15Z",
+  "version": "0.1.14",
+  "notes": "Estimator link (turn on in Settings): live quantities from Estimator.",
+  "pub_date": "2026-12-07T11:24:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzYwdTNGM0VYNGhQbW9hczkva0V4cVpNUll2OFU1elIxbEdsRFlwaVVZaExnajZCdXRjcUZRbWxlVjI1RWtFcm9pZjlLZCtXNW1hVHhVT01VMFpKOXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjMxMTk1CWZpbGU6UkFDIFByb18wLjEuMTNfeDY0LXNldHVwLmV4ZQorWnd5NXduOGRIaUdnVGpqTk9nTzk0TjE2WERVdGtpcWdRUHpGdWNkRG1ObFVmQUF0d2VqcGljMkd3SzQ1OWQycHcrdlZEeEFrdnduU3VPTGRFckZCZz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNy9Vb3JvREMyM0E3cFJhbk54UnF1dUpVczZybjZXejdMTWxPQWVEZGtBWG5RS1lVMTRzTXJmNm01UW90S04yS0N0K01tdWRnVGllaHBxV01zMjZ6ZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQyNjU4CWZpbGU6UkFDIFByb18wLjEuMTRfeDY0LXNldHVwLmV4ZQp1bHNaSDJzZlV5VVdkVWdBMUp6OVlqTm96SUNWK1RlS1Q5b2h0UUdTTlpHVFo1VC95MXZPL1RBZ2Mwei9XNVBPQldrNGRLWGVPdzRCdloxM1pWUHpDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.14_x64-setup.exe"
     }
   }
 }
