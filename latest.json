@@ -1,11 +1,11 @@
 {
-  "version": "0.1.8",
-  "notes": "Review flow: send BOQs for checking and pricing, return or mark ready, row notes, change marks, Windows notifications.",
-  "pub_date": "2026-12-05T05:32:34Z",
+  "version": "0.1.9",
+  "notes": "New home layout, Issued BOQ page with saved PDF and Excel files, new file names, drag rows fixed.",
+  "pub_date": "2026-12-07T07:07:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3d0L0tkMFZnK1VrR1dSWXkxSjd6ZTU2NEhhZFlOaUU2QWdpSGJQdjB4SElYUDZNdjh4NTkxTFlQbVBzNXBOcDVSaGFSY1lZREwzR0tIbjZMb211S2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ4NzU0CWZpbGU6UkFDIFByb18wLjEuOF94NjQtc2V0dXAuZXhlClA1alJyRjlRMFlEdXR3VHJSK0J0TFI4TmVCRkl6dXViZUR5ZW8yMTJmNEEzRmtWR09odExQWGdZTGZRdkdPSjl1QjIzbFliQXpvK3l3N3Q2ZGl0bkR3PT0K",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzBMSC9aTkZYNDNUQi9TZXJNUmdzU1YvbmY2OUxNUWRib0dLdzFvdWQ0WXFCRzhJelhjV1BSOFE3ZFlhQ3FOWDM5ZS95TEptNmd3aWpZRUkwemppd0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI3MjMyCWZpbGU6UkFDIFByb18wLjEuOV94NjQtc2V0dXAuZXhlClVMSUdxWkJqbDJWYitZdXhVUGo5UklqRDFsc1pTVjNqQlZmbnVoaEFKYVFTbVpzdEo1NmRTdjJJOFl0M0VnRkZ0UW44bnFibnFtVnFXcHZCKzBKdkFBPT0K",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.9_x64-setup.exe"
     }
   }
 }
