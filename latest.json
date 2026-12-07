@@ -1,11 +1,11 @@
 {
-  "version": "0.1.14",
-  "notes": "Estimator link (turn on in Settings): live quantities from Estimator.",
-  "pub_date": "2026-12-07T11:24:18Z",
+  "version": "0.1.15",
+  "notes": "Estimator items can't be used twice in one BOQ.",
+  "pub_date": "2026-12-07T11:59:51Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNy9Vb3JvREMyM0E3cFJhbk54UnF1dUpVczZybjZXejdMTWxPQWVEZGtBWG5RS1lVMTRzTXJmNm01UW90S04yS0N0K01tdWRnVGllaHBxV01zMjZ6ZHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQyNjU4CWZpbGU6UkFDIFByb18wLjEuMTRfeDY0LXNldHVwLmV4ZQp1bHNaSDJzZlV5VVdkVWdBMUp6OVlqTm96SUNWK1RlS1Q5b2h0UUdTTlpHVFo1VC95MXZPL1RBZ2Mwei9XNVBPQldrNGRLWGVPdzRCdloxM1pWUHpDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzV1M3YvT3VCeWh5eDNGVmRDUkUvOFQ4Q2VaWnIyVHNhNkRsaUhBY2h2NVM2RGFqVlpCalBjd2g0NkFtVDlkZWl3QmtFWklEMnNBNTNNM2VtR2l2aHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQ0NzkxCWZpbGU6UkFDIFByb18wLjEuMTVfeDY0LXNldHVwLmV4ZQpoZzJMSWl3SnBkRmtpS2xwSkZmbHlCSUV0NVNUOFF2ZjFmSkNvMjFXR2t1bjhSeno0Unp5Rm0wUTJKaytMYnlTZGUvK2FlLzgreGM3ZVBSeVhIL0hDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.15_x64-setup.exe"
     }
   }
 }
