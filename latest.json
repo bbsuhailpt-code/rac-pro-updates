@@ -1,11 +1,11 @@
 {
-  "version": "0.1.10",
-  "notes": "Locations inside clients, Issued BOQ shows the latest issue only, issued files made automatically.",
-  "pub_date": "2026-12-07T07:27:44Z",
+  "version": "0.1.12",
+  "notes": "Settings as a full page, menus no longer cut off, table fits narrow windows.",
+  "pub_date": "2026-12-07T07:41:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzZkNEtSdjM2dk1XcFlQcXZPN0kwc0N3WVlTUituYUY0RlJIWG5yUWlqb0V5L2ZZNGFKK1F1WUZRVjVoSzlDY0tXaG1ORHI0R3lzOHRicU93dFpsQXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI4NDY0CWZpbGU6UkFDIFByb18wLjEuMTBfeDY0LXNldHVwLmV4ZQpzZzFMSjdDSU9NWjBqbUJGQTdDVktldEwzdmxRQi9kWk5wRlczSllIWGd3Z1ZHQU5UUWVReWpBbkFRTis1UVBXVzZhS1ExbWpGYWJ5d1Z6YnY1ekFEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzkrdzdFd2Z3RUFsZlFDbkpxZW9WU1BTc2E0Wmw4NXJNK0hzNEdKRWc3ZzJZeS9QL09QMHFrUXZMT2VERThxNXh4YjZONHhrMHdLbzdZNEswanVNd0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjI5Mjg1CWZpbGU6UkFDIFByb18wLjEuMTJfeDY0LXNldHVwLmV4ZQpmRldyWEYydmgzU1A3Z1VLR2Rjb29Ma1NCMzloS2dTNFNwOUE2WXdWZTkwbmhVZmY3Q2U0QXlwZmVwVmdHRXRiNWNDZmFzYXdYeml2cm1iSHJaUVpEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.12_x64-setup.exe"
     }
   }
 }
