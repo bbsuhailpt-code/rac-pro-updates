@@ -1,11 +1,11 @@
 {
-  "version": "0.1.18",
-  "notes": "Pro/Lite edition, invoices and POs without a BOQ, quick PDF from lists, Quotation groups fold/unfold.",
-  "pub_date": "2026-12-08T06:03:41Z",
+  "version": "0.1.19",
+  "notes": "Delete the latest revision (only the person who made it); its Issued folder is deleted too.",
+  "pub_date": "2026-12-10T08:21:03Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzRsWG1Fb29YMEVvM3A0K01nQmxxaVByYTR3SXFvR09Kd1phUmp0QUFFU2gzVHZnRG1ZSlRJYVliNk83ZFc5WkJ1N0Nhb3FhOHZGKzc5UlN3SndDVkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA5ODEzCWZpbGU6UkFDIFByb18wLjEuMThfeDY0LXNldHVwLmV4ZQp2R3pmOWZMLzdzUExOMjlLMzlBc0pveXgwQmFYNEVTdy9MZGdiY3dHWXlsVXdtbzU4bEo5QkNQaWVudm1HbElPck5pYlVVb0kzeGE1QkNzN0daRTBBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzRXaHcxT1pIVTBteDRtUXpCYVNiZ3FTdjhFS3dUekk1SkI4cEF6VnNOa0plbVlFOTRJaklZcGtacmgySXhPeCtwaStxMUJpVUk3RmJnTGJ4QXhLOFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkwODYyCWZpbGU6UkFDIFByb18wLjEuMTlfeDY0LXNldHVwLmV4ZQpUejVrZkZwNzlxcEhzVGZQV0dtQTVtaDJqeVNiMTd5U1ErSi96RmpLcWtFaXhkNUt2WEJuSUVMMFdSWDh0aHJKWklxY25ZY1NoOWU5bnQ5VlNlek1Ddz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.19_x64-setup.exe"
     }
   }
 }
