@@ -1,11 +1,11 @@
 {
-  "version": "0.1.19",
-  "notes": "Delete the latest revision (only the person who made it); its Issued folder is deleted too.",
-  "pub_date": "2026-12-10T08:21:03Z",
+  "version": "0.1.20",
+  "notes": "My drafts (private BOQs and variations), client details filled on Move to client, edits on a later day ask: new revision?",
+  "pub_date": "2026-12-11T08:13:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzRXaHcxT1pIVTBteDRtUXpCYVNiZ3FTdjhFS3dUekk1SkI4cEF6VnNOa0plbVlFOTRJaklZcGtacmgySXhPeCtwaStxMUJpVUk3RmJnTGJ4QXhLOFFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODkwODYyCWZpbGU6UkFDIFByb18wLjEuMTlfeDY0LXNldHVwLmV4ZQpUejVrZkZwNzlxcEhzVGZQV0dtQTVtaDJqeVNiMTd5U1ErSi96RmpLcWtFaXhkNUt2WEJuSUVMMFdSWDh0aHJKWklxY25ZY1NoOWU5bnQ5VlNlek1Ddz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzZLanRyWEtpNWxKYXBVSlNMdm5hMXcyUGdHNm1FcXJVL2ZvMWZpZXZZNjBRVzhWRmFHYU5tRkQzQlJOUDFxNGlreElVU3VYR3FGV0xtbDR5SktIcGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc2ODI0CWZpbGU6UkFDIFByb18wLjEuMjBfeDY0LXNldHVwLmV4ZQpRY1VWNVVkN29veEJQQnprbzdXeFJmdHpIRzFqM2czT3hZbUU1ZXdxeTNCQjNFenFETjJUVHZwQk5nRjE1RnVzUVIwbUM2WVRZKytSK2o0NE5PNEFEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.20_x64-setup.exe"
     }
   }
 }
