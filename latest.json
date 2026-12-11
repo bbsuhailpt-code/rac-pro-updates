@@ -1,11 +1,11 @@
 {
-  "version": "0.1.23",
-  "notes": "Web editor mode: allowed users edit in a laptop or iPad browser through the web link.",
-  "pub_date": "2026-12-11T13:26:57Z",
+  "version": "0.1.24",
+  "notes": "Web editors list shows every RAC Pro user.",
+  "pub_date": "2026-12-11T13:38:21Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3ovVmVJMVZKRGRVQ2lQTlJoYklKdXpjQUpRSEdLc2NETTl5aFVmT0pLeFRBNUt2NDB5MnFSNWFTT1BMVzVzekNla3RjdmdnTUhVM2Q5cFMyRmVmNVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk1NjE3CWZpbGU6UkFDIFByb18wLjEuMjNfeDY0LXNldHVwLmV4ZQo3bkdzOEE0SjBnUVErVTc3QmplTmN1WFBVY2R6MVVUNlE2bHRCaEtSeWxJZVh0U3lzWk5Pc21ZdHQ0WTFKcGxlejJRZlY1c3RkRk9LYkhJblZKRFlCdz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzJpbWZYRWE4NFYwMVFnM0hxOWxlYXk2TlNrL0JvNWQ5Y3U2Zk9RU3Job1lKMzdMSE1xMWZjVXhsMWV3RmxpY2VOSTJnY2FZVjM2RitsZmJMSXZQeGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2MzAwCWZpbGU6UkFDIFByb18wLjEuMjRfeDY0LXNldHVwLmV4ZQpMMVNWWHhWdkZWZHJ5ZVdEZUhxVkhDc0tSdmNSaVQ0Zi9GYUxKN3phSTByTm5zTjdrM2luM2JJekU1N2tWV2JXTWo1S01uL3dWdXJOM2ZTbTBxL3FEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.24_x64-setup.exe"
     }
   }
 }
