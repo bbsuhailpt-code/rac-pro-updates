@@ -1,11 +1,11 @@
 {
-  "version": "0.1.21",
-  "notes": "Settings \u2192 Text style: headings in full caps; item descriptions start each sentence with a capital and end with a full stop.",
-  "pub_date": "2026-12-11T08:26:05Z",
+  "version": "0.1.22",
+  "notes": "Phone access: view BOQs and PDFs on a phone (Tailscale built in, PIN per user).",
+  "pub_date": "2026-12-11T12:46:45Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3lqTkR6SVBoaWsvMWxIZkhtRUxiNEh6a0tCTE9pR0lUMC9aUGFMQ2FKOWFQQTFNZGtWKy9wNDJqRlNHL21IWm42MHZ1U1k3UTdDSlFLT0xIc0NNbEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc3NTY1CWZpbGU6UkFDIFByb18wLjEuMjFfeDY0LXNldHVwLmV4ZQpJcVI2NjlITEVONHAxRzgxUnpHNUo4Z01tQVBhbS9WT1FZdVdKdFIzNWV6Q21tZmhPRlpxUDdVSENMVU1IZ1RqMGZWRU1kN0tXNFMzaDQ3TnNWc0VDdz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzZyUlFjb1IvdmcvK2F1bGQybFhXQ1B5V2hXdUt3OGdKaWJhWWxUMGNjSWRvV09pa1I3Wk12anh6UXdITExqUjROdTRRMWZKTitVd1JwcDg5aFlRMVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTkzMjA0CWZpbGU6UkFDIFByb18wLjEuMjJfeDY0LXNldHVwLmV4ZQp6T3IxZVZUZkp3c004M05tL2lvUWs4ektWeWhndStxVU5jWlhqUG5TekNtWG41MGg1Q1dtNitZRTRoZUZFZjN4R3hCQUxQcTFlVWhPTWpReWlCazRDQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.22_x64-setup.exe"
     }
   }
 }
