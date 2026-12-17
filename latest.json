@@ -1,11 +1,11 @@
 {
-  "version": "0.1.24",
-  "notes": "Web editors list shows every RAC Pro user.",
-  "pub_date": "2026-12-11T13:38:21Z",
+  "version": "0.1.25",
+  "notes": "Claude connection: Claude can read RAC Pro and write private drafts for the owner.",
+  "pub_date": "2026-12-17T11:01:06Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzJpbWZYRWE4NFYwMVFnM0hxOWxlYXk2TlNrL0JvNWQ5Y3U2Zk9RU3Job1lKMzdMSE1xMWZjVXhsMWV3RmxpY2VOSTJnY2FZVjM2RitsZmJMSXZQeGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2MzAwCWZpbGU6UkFDIFByb18wLjEuMjRfeDY0LXNldHVwLmV4ZQpMMVNWWHhWdkZWZHJ5ZVdEZUhxVkhDc0tSdmNSaVQ0Zi9GYUxKN3phSTByTm5zTjdrM2luM2JJekU1N2tWV2JXTWo1S01uL3dWdXJOM2ZTbTBxL3FEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzk2V0FyV0RvYXo5Tm5jZnBmM2VqUms2T0FVWTFOaFlMTWw2N29JRHdxYzQ5cUxPNkZlZXhKMUYyTFZYblBydFhYVkhMdE5ITzgrek40a2h6WmdiZndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA1MjY1CWZpbGU6UkFDIFByb18wLjEuMjVfeDY0LXNldHVwLmV4ZQpjNkUvZzVRaTBveVk1eDhMTjVVTndweFIrWnIxOGtPUEMzaXQyQ1JhdTBmTzNPeVB0S0V4RTk5MVF3ZlZHTUFaTU1oNUc1VXprenErc3djOFpyV2NEdz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.25_x64-setup.exe"
     }
   }
 }
