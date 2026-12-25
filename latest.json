@@ -1,11 +1,11 @@
 {
-  "version": "0.1.28",
-  "notes": "One Total when there is no discount, the change-history mark shows straight away, and the preview Rate column is fixed in dark mode.",
-  "pub_date": "2026-12-25T14:18:36Z",
+  "version": "0.1.29",
+  "notes": "Revert a change from the change history, and change records are kept for ever.",
+  "pub_date": "2026-12-25T14:25:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNytYVkZMbHM2WUJXK1ZIZ2dQNkVXeVJROCs0K0pBTm16RjZUZ24rd0tRLytHS0xBbUEwNW5XdmhrYWZROWYyWmpCOEpKT0pocjk2T3ljZ2N6emlLQWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4Mjk4CWZpbGU6UkFDIFByb18wLjEuMjhfeDY0LXNldHVwLmV4ZQp3ejllODJPYzY4ODgzNCtsN2tReWErZFlJTjdDOCtRVHpLWFVXSHZwQ3FvczNUdHYwbTdMSWROVDlmTGxNcHJmbUJEWitxZGZyd1hwUWFPMmU3UzdDUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3dqMlA0bnpIY0FLS0oxSHhjd2ttNDlDM29hQlZIZFNMaStWeTFEMkczcERVVFlUWnpRZUxDclBlRHI4clM0Vlo0ZGxxWDlBQkwxSUpMTzhqSDlYUWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4NzA2CWZpbGU6UkFDIFByb18wLjEuMjlfeDY0LXNldHVwLmV4ZQpkSjV2UHljZzlsYlVFR1gvNTdqeU9NcGkxL2JrcWVCRTNtcnFyaGNybEZkRHNHUWQ3dmptZGtDb3R6cUtYQWJEcmp6SXRTS21zc3pvUDdMUXZmcFFEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.29_x64-setup.exe"
     }
   }
 }
