@@ -1,11 +1,11 @@
 {
-  "version": "0.1.25",
-  "notes": "Claude connection: Claude can read RAC Pro and write private drafts for the owner.",
-  "pub_date": "2026-12-17T11:01:06Z",
+  "version": "0.1.26",
+  "notes": "BOQ without sections, change history, discount on/off, date in words, and fixes to the toolbars, reordering, undo and Find.",
+  "pub_date": "2026-12-25T13:41:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzk2V0FyV0RvYXo5Tm5jZnBmM2VqUms2T0FVWTFOaFlMTWw2N29JRHdxYzQ5cUxPNkZlZXhKMUYyTFZYblBydFhYVkhMdE5ITzgrek40a2h6WmdiZndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTA1MjY1CWZpbGU6UkFDIFByb18wLjEuMjVfeDY0LXNldHVwLmV4ZQpjNkUvZzVRaTBveVk1eDhMTjVVTndweFIrWnIxOGtPUEMzaXQyQ1JhdTBmTzNPeVB0S0V4RTk5MVF3ZlZHTUFaTU1oNUc1VXprenErc3djOFpyV2NEdz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzlmeFJNVWt2L0tva1JMYmxNK3hlSTVrcS9OU2duR1dXYTJUV2E4UDBydTJHWGltazl2eU9vcmlBNllHV2FSdTM2R0cvak9DTjBlMkJERnVTbk5UREFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA2MDc4CWZpbGU6UkFDIFByb18wLjEuMjZfeDY0LXNldHVwLmV4ZQo5V1ZOaWZJYlVCYWg2UjdoWklrQWVKbVFqS3B1K09ZeGhSejNEeHlubkRna2U5WlFpeWxNU1lBV0JVNnJqTG1HZTJobWUycGI1aUJ0VGNVUm1RRVVDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.26_x64-setup.exe"
     }
   }
 }
