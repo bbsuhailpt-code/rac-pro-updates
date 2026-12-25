@@ -1,11 +1,11 @@
 {
-  "version": "0.1.26",
-  "notes": "BOQ without sections, change history, discount on/off, date in words, and fixes to the toolbars, reordering, undo and Find.",
-  "pub_date": "2026-12-25T13:41:46Z",
+  "version": "0.1.27",
+  "notes": "Change history now keeps long text edits, and the app no longer locks when there is no internet.",
+  "pub_date": "2026-12-25T14:07:32Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzlmeFJNVWt2L0tva1JMYmxNK3hlSTVrcS9OU2duR1dXYTJUV2E4UDBydTJHWGltazl2eU9vcmlBNllHV2FSdTM2R0cvak9DTjBlMkJERnVTbk5UREFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA2MDc4CWZpbGU6UkFDIFByb18wLjEuMjZfeDY0LXNldHVwLmV4ZQo5V1ZOaWZJYlVCYWg2UjdoWklrQWVKbVFqS3B1K09ZeGhSejNEeHlubkRna2U5WlFpeWxNU1lBV0JVNnJqTG1HZTJobWUycGI1aUJ0VGNVUm1RRVVDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3lUbDFRQTNpZkQvOUZFYjRjTmEwMXN6VUw4Z1VueGhmQ2kxRTZQS3o5Ry82SHQwNWc2RDBPcUUrVFFOS29JNnEzOWhHb0dZWkxpa1BMdEtJeVdTVVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA3NjM0CWZpbGU6UkFDIFByb18wLjEuMjdfeDY0LXNldHVwLmV4ZQovY2V0Ri9mRytmMUxzWFFVRWdtc2NpT3N0TG9pOWUrRzdzSTVkWVpUN3lPUzl1ZzhHK0J3cTNXaUsyMmpWbXVyQTRwOVJBclR6Q2l3T2FyVjZWYTVEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.27_x64-setup.exe"
     }
   }
 }
