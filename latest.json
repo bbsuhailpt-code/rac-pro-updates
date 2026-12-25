@@ -1,11 +1,11 @@
 {
-  "version": "0.1.29",
-  "notes": "Revert a change from the change history, and change records are kept for ever.",
-  "pub_date": "2026-12-25T14:25:25Z",
+  "version": "0.1.30",
+  "notes": "Price suggestions from earlier BOQs: click a rate box to see past prices for similar items.",
+  "pub_date": "2026-12-25T14:30:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3dqMlA0bnpIY0FLS0oxSHhjd2ttNDlDM29hQlZIZFNMaStWeTFEMkczcERVVFlUWnpRZUxDclBlRHI4clM0Vlo0ZGxxWDlBQkwxSUpMTzhqSDlYUWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4NzA2CWZpbGU6UkFDIFByb18wLjEuMjlfeDY0LXNldHVwLmV4ZQpkSjV2UHljZzlsYlVFR1gvNTdqeU9NcGkxL2JrcWVCRTNtcnFyaGNybEZkRHNHUWQ3dmptZGtDb3R6cUtYQWJEcmp6SXRTS21zc3pvUDdMUXZmcFFEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzF2Z3RnZXpkUFRVVkVwOU5Wc1lDVnQ3blF6bS85d0lDYnVId3JjbjEvRSs5TVh2U1VDVFU2M1RNV2ZxNjBPWWFqTHA1NlBhL3Q4TXltdG83TkpGUXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4OTkyCWZpbGU6UkFDIFByb18wLjEuMzBfeDY0LXNldHVwLmV4ZQp4a1JlYUVpM2pZYXBqQ3hmKzZRRGh2d1dmSHNPV0F5cFRyZktzYkdNK0Z2dENqUklJeVZHS3pXRXl5ZDVrWkN3QmxxdGp1R0gwZmdEc3l6NGdZdzBCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.30_x64-setup.exe"
     }
   }
 }
