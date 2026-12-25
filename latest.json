@@ -1,11 +1,11 @@
 {
-  "version": "0.1.27",
-  "notes": "Change history now keeps long text edits, and the app no longer locks when there is no internet.",
-  "pub_date": "2026-12-25T14:07:32Z",
+  "version": "0.1.28",
+  "notes": "One Total when there is no discount, the change-history mark shows straight away, and the preview Rate column is fixed in dark mode.",
+  "pub_date": "2026-12-25T14:18:36Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiN3lUbDFRQTNpZkQvOUZFYjRjTmEwMXN6VUw4Z1VueGhmQ2kxRTZQS3o5Ry82SHQwNWc2RDBPcUUrVFFOS29JNnEzOWhHb0dZWkxpa1BMdEtJeVdTVVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA3NjM0CWZpbGU6UkFDIFByb18wLjEuMjdfeDY0LXNldHVwLmV4ZQovY2V0Ri9mRytmMUxzWFFVRWdtc2NpT3N0TG9pOWUrRzdzSTVkWVpUN3lPUzl1ZzhHK0J3cTNXaUsyMmpWbXVyQTRwOVJBclR6Q2l3T2FyVjZWYTVEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNytYVkZMbHM2WUJXK1ZIZ2dQNkVXeVJROCs0K0pBTm16RjZUZ24rd0tRLytHS0xBbUEwNW5XdmhrYWZROWYyWmpCOEpKT0pocjk2T3ljZ2N6emlLQWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4Mjk4CWZpbGU6UkFDIFByb18wLjEuMjhfeDY0LXNldHVwLmV4ZQp3ejllODJPYzY4ODgzNCtsN2tReWErZFlJTjdDOCtRVHpLWFVXSHZwQ3FvczNUdHYwbTdMSWROVDlmTGxNcHJmbUJEWitxZGZyd1hwUWFPMmU3UzdDUT09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.28_x64-setup.exe"
     }
   }
 }
