@@ -1,11 +1,11 @@
 {
-  "version": "0.1.30",
-  "notes": "Price suggestions from earlier BOQs: click a rate box to see past prices for similar items.",
-  "pub_date": "2026-12-25T14:30:11Z",
+  "version": "0.1.31",
+  "notes": "Sums in number boxes, and fixes for security, lost work, invoice printing, Excel import and editing.",
+  "pub_date": "2026-12-31T06:39:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzF2Z3RnZXpkUFRVVkVwOU5Wc1lDVnQ3blF6bS85d0lDYnVId3JjbjEvRSs5TVh2U1VDVFU2M1RNV2ZxNjBPWWFqTHA1NlBhL3Q4TXltdG83TkpGUXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjA4OTkyCWZpbGU6UkFDIFByb18wLjEuMzBfeDY0LXNldHVwLmV4ZQp4a1JlYUVpM2pZYXBqQ3hmKzZRRGh2d1dmSHNPV0F5cFRyZktzYkdNK0Z2dENqUklJeVZHS3pXRXl5ZDVrWkN3QmxxdGp1R0gwZmdEc3l6NGdZdzBCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUMTJOOWIrbkNiNzNtSEFYNXVKNkZZeENpYlVsQ0JKQXUvUDhKdlpWQ3FRemRKNi9OaUJpaWJRU2ZIOEd5UjNjcS9qRHlBRHZpaWNiOGR4elNveDlYOG9GSTBTSk41S0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njk5MTk0CWZpbGU6UkFDIFByb18wLjEuMzFfeDY0LXNldHVwLmV4ZQpjbEY2eERFeks4cC9qWXhpQ0M4VElvM0h6bXQvdEh1M3ZydFJ3MkpwdFpPOFN3bHQvSjdyWVZtWlNPa2FxTmV2aUJyZWg1TEtDUURmNXE3ZVQvZUVDdz09Cg==",
+      "url": "https://raw.githubusercontent.com/bbsuhailpt-code/rac-pro-updates/main/installers/RAC-Pro_0.1.31_x64-setup.exe"
     }
   }
 }
